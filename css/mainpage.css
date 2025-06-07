@@ -1,0 +1,223 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #e0f7fa, #ffffff);
+    color: #2c3e50;
+    align-items: center;
+}
+
+.top-bar {
+    width: 100%;
+    padding: 20px 40px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: flex-end;
+    box-sizing: border-box;
+    z-index: 1000;
+}
+
+.top-right a {
+    font-size: 16px;
+    font-weight: bold;
+    color: #00796b;
+    text-decoration: none;
+}
+
+.top-right a:hover {
+    text-decoration: underline;
+}
+
+.full-height.center-content {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 80px;
+}
+
+.main-title {
+    font-size: 36px;
+    font-weight: bold;
+    color: #00796b;
+    margin-bottom: 20px;
+}
+
+.tagline {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.button-section {
+    text-align: center;
+}
+
+.login-btn {
+    background-color: #00796b;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.login-btn:hover {
+    background-color: #005f56;
+}
+
+.dash-body {
+    flex: 1;
+    padding: 30px;
+    background-color: #def1ef;
+    overflow-y: auto;
+}
+
+.dash-body h3 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin-top: 100px;
+    text-align: right;
+}
+
+.dash-body h1 {
+    font-size: 32px;
+    font-weight: bold;
+    color: #00796b;
+    margin-bottom: 20px;
+}
+
+.dash-body p {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    text-align: right;
+}
+
+.dash-body p br {
+    margin-bottom: 50px;
+}
+
+.dash-body p {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.dashboard-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.dashboard-items {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px 0;
+    display: inline-block;
+    width: 200px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    border: 2px solid #00796b;
+}
+
+.h1-dashboard {
+    font-size: 30px;
+    font-weight: bold;
+    color: #00796b;
+    text-align: center;
+}
+
+.h3-dashboard {
+    font-size: 20px;
+    margin-top: 5px;
+    color: #333;
+    text-align: center;
+}
+
+.upcoming-booking-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.upcoming-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px 20px;
+    width: 250px;
+    color: #333;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    border: 2px solid #00796b;
+}
+
+.upcoming-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.upcoming-detail {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.input-text {
+    padding: 10px;
+    width: 100%;
+    max-width: 500px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.non-style-link {
+    color: #2980b9;
+    text-decoration: none;
+}
+
+.non-style-link:hover {
+    text-decoration: underline;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    max-width: 1000px;
+    margin-bottom: 40px;
+}
+
+.header-left .his-logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #00796b;
+    letter-spacing: 1px;
+}
+
+.header-right .nav-item {
+    font-size: 16px;
+    text-transform: uppercase;
+    color: #00796b;
+    font-weight: 500;
+}
