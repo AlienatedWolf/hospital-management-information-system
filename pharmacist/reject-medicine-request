@@ -1,0 +1,35 @@
+<?php
+session_start();
+if (isset($_SESSION["user"])) {
+    if ($_SESSION["user"] == "" || $_SESSION['usertype'] != 'ph') {
+        header("location: ../login.php");
+        exit();
+    }
+} else {
+    header("location: ../login.php");
+    exit();
+}
+
+include("../connection.php");
+
+if ($_POST && isset($_POST['preid'], $_POST['parid'])) {
+    $preid = $_POST['preid'];
+    $parid = $_POST['parid'];
+
+    $updateRequest = $database->prepare("UPDATE medicine_request SET parid = ?, status = 'rejected' WHERE preid = ?");
+    $updateRequest->bind_param("ii", $parid, $preid);
+    $updateRequest->execute();
+
+    if ($updateRequest->affected_rows > 0) {
+        $error = '4';
+    } else {
+        $error = '1';
+    }
+
+} else {
+    $error = '3'; 
+}
+
+header("location: prescription.php?action=approve&error=" . $error);
+exit();
+?>
