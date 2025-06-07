@@ -1,0 +1,232 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #e0f7fa, #ffffff);
+    align-items: center;
+}
+
+.container {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 250px;
+    background-color: #00796b;
+    color: #bdbdbd;
+    overflow-y: auto;
+    z-index: 1000;
+}
+
+.menu-container {
+    padding: 20px;
+    
+}
+
+.profile-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.profile-img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.profile-title {
+    text-align: center;
+    font-weight: bold;
+    font-size: 15px;
+    color: #bdbdbd;
+}
+
+.profile-subtitle {
+    text-align: center;
+    font-size: 15px;
+    color: #bdbdbd;
+}
+
+.logout-btn {
+    margin-top: 10px;
+    background-color: #f72020;
+    color: #ffffff;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.logout-btn:hover {
+    background-color: #e60000;
+}
+
+.menu-row {
+    margin: 20px 0;
+}
+
+
+.menu-rows {
+    display: block;
+    padding: 5px 15px;
+    color: #bdbdbd;
+    text-decoration: none;
+    font-size: 15px;
+    transition: background-color 0.3s, color 0.3s;
+    outline: none;
+}
+
+.menu-text {
+    color: #ffffff;
+    font-size: 15px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+
+.menu-btn {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #004d40;
+    transition: background-color 0.2s ease;
+}
+
+.menu-btn:hover {
+    background-color: #3d958a;
+}
+
+.menu-rows {
+    color: #bdbdbd !important;
+    text-decoration: none;
+    font-size: 15px;
+    padding-left: 10px;
+}
+
+.menu-rows-active {
+    color: #bdbdbd !important;
+}
+
+.menu-active {
+    background-color: #052b25;
+}
+
+.menu-active .menu-text {
+    font-weight: bold;
+}
+
+.dash-body {
+    margin-left: 250px;
+    padding: 20px;
+    background-color: #def1ef;
+    min-height: 100vh;
+    box-sizing: border-box;
+    transition: margin-left 0.3s ease;
+}
+
+.index-header1 {
+    margin-bottom: 150px;
+}
+
+.index-header2 {
+    margin-bottom: 100px;
+}
+
+.popup {
+    background: #ffffff;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    border: 2px solid #00796b;
+    max-width: 500px;
+    width: 90%;
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 56%;
+    transform: translate(-50%, -50%);
+}
+
+.popup .close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    text-decoration: none;
+    font-size: 25px;
+    color: #333;
+}
+
+.back-button {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.btn-primary-soft {
+    background-color: #00796b;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+}
+
+.btn-primary-soft:hover {
+    background-color: #004d40; /
+}
+
+.btn-primary-softs {
+    background-color: #f72020;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+}
+
+.btn-primary-softs:hover {
+    background-color: #e60000; /
+}
+
+.btn-icon-back {
+    width: 100%;
+    padding: 10px;
+    background-color: #00796b;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary-soft:focus {
+    outline: none;
+    border-color: #009688;
+}
